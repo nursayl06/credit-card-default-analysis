@@ -1,0 +1,6 @@
+hypothesis,what is tested,test,role,statistic,p,effect size,decision
+H1,late last month × non-payment,chi-square,primary,"χ² = 4,065",< 0.001,"RR = 3.6, V = 0.37",Reject H0
+H2,mean limit: paid vs did not pay,Welch t-test,primary,t = -29.0,< 0.001,"difference 48 thousand NT$, d = 0.39",Reject H0
+H2,limit ranks: paid vs did not pay,Mann–Whitney U,backup,"U = 59,257,218",< 0.001,medians 150 vs 90,Reject H0
+H3,sex × non-payment,chi-square,primary,χ² = 47.9,< 0.001,V = 0.04,Reject H0
+H3,education × non-payment,chi-square,primary,χ² = 160.4,< 0.001,V = 0.07,Reject H0

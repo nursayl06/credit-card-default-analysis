@@ -1,0 +1,8 @@
+,value
+clients,"30,000"
+did not pay,22.1% (95% CI 21.7%–22.6%)
+mean credit limit,167.5 thousand NT$ (95% CI 166.0–169.0)
+median September bill,22.4 thousand NT$ (bootstrap 95% CI 21.6–23.3)
+H1,"late last month 50.3% vs not late 13.8% did not pay; RR = 3.6, V = 0.37, p < 0.001"
+H2,"mean limit 178 (paid) vs 130 (did not pay) thousand NT$; d = 0.39, p < 0.001"
+H3,"Cramér's V: sex 0.04, education 0.07 (payment status last month: 0.42)"

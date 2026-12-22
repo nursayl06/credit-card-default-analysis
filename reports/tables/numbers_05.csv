@@ -1,0 +1,32 @@
+,value
+reg_r2,0.14967766997403364
+reg_r2_test,0.1418198472154708
+reg_pct,29.974314520496158
+reg_pct_low,28.290938574455105
+reg_pct_high,31.618173081713373
+reg_pct_n_late,16.20771036062669
+rule_checked,10.38888888888889
+rule_found,32.39578101456554
+rule_saving,21.9972724
+everyone_saving,2.5659365
+budget,935.0
+test_clients,9000.0
+found_rule_n,645.0
+found_model_n,645.0
+defaulters_test,1991.0
+found_log,29.83425414364641
+found_tree,32.39578101456554
+saving_log,14.9513405
+saving_tree,22.199548599999996
+auc_log,0.7487406053736321
+auc_tree,0.7539807289458291
+dummy_accuracy,0.7787777777777778
+missed_n,1346.0
+missed_no_late,55.05200594353641
+second_rule_checked_train,22.90952380952381
+second_rule_found_train,52.2497308934338
+vif_bills_min,14.876662345754637
+vif_bills_max,27.61206992494162
+vif_other_max,4.692052106044882
+best_rule,2+ months late now
+second_rule,Late last month
